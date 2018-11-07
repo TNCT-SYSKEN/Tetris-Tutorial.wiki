@@ -1,9 +1,9 @@
 # Welcome to the Tetris-Tutorial wiki!
 
 # [１回目](https://github.com/TNCT-SYSKEN/Tetris-Tutorial/wiki/１回目)
-* OpenSiv3Dの環境構築
-* Githubのプロジェクトをダウンロード
-* プロジェクトをコンパイル
+< * OpenSiv3Dの環境構築
+< * Githubのプロジェクトをダウンロード
+< * プロジェクトをコンパイル
 
 
 ## [２回目](https://github.com/TNCT-SYSKEN/Tetris-Tutorial/wiki/２回目)
