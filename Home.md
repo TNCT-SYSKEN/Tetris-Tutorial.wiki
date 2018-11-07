@@ -9,6 +9,7 @@
 
 
 ## [２回目](https://github.com/TNCT-SYSKEN/Tetris-Tutorial/wiki/２回目)
+* ひな形プロジェクトのダウンロード
 * 背景の描写
 * ゲーム画面の描写
 * ミノの自動生成
